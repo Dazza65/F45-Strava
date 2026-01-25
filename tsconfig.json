@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "esModuleInterop": true,
+    "target": "ES2020",
+    "moduleResolution": "node",
+    "types": ["node"],
+    "sourceMap": true,
+    "outDir": "./dist",
+    "strict": false
+  },
+  "include": ["*.ts"],
+  "exclude": ["node_modules"]
+}
