@@ -3,11 +3,11 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "auth": "ts-node StravaAuth.ts",
-    "upload": "ts-node UploadWorkout.ts",
-    "create-tcx": "ts-node UploadWorkout.ts",
-    "fetch-json": "ts-node UploadWorkout.ts",
-    "check": "ts-node CheckUpload.ts",
+    "auth": "ts-node application/src/StravaAuth.ts",
+    "upload": "ts-node application/src/UploadWorkout.ts",
+    "create-tcx": "ts-node application/src/UploadWorkout.ts",
+    "fetch-json": "ts-node application/src/UploadWorkout.ts",
+    "check": "ts-node application/src/CheckUpload.ts",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],

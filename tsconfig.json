@@ -7,8 +7,9 @@
     "types": ["node"],
     "sourceMap": true,
     "outDir": "./dist",
+    "rootDir": "./application/src",
     "strict": false
   },
-  "include": ["*.ts"],
+  "include": ["application/src/**/*.ts"],
   "exclude": ["node_modules"]
 }
