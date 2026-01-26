@@ -4,6 +4,7 @@ interface ILionheartSession {
   data: {
     summary: {
       estimatedCalories: number;
+      points: number;
       heartrate: {
         average: number;
         max: number;
@@ -17,7 +18,12 @@ interface ILionheartSession {
       }>;
     };
     workout: {
+      name: string;
+      description: string;
       type: { name: string };
+    };
+    studio: {
+      name: string;
     };
     classInfo: {
       timestamp: number;

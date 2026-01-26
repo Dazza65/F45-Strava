@@ -62,9 +62,11 @@ async function uploadWorkout(options: UploadWorkoutOptions) {
 
     // Upload to Strava
     console.log('Uploading to Strava...');
+    const activityName = workoutName || `${sessionData.data.studio.name} - ${sessionData.data.workout.name}`;
+    const defaultDescription = `${sessionData.data.workout.description}\nClass Score: ${sessionData.data.summary.points}`;
     const uploadResult = await uploadTcxFile(access_token, tcxFilePath, {
-      name: workoutName || `F45 Workout - ${classDate}`,
-      description: workoutDescription || sessionData.data.workout.type.name,
+      name: activityName,
+      description: workoutDescription || defaultDescription,
       data_type: 'tcx',
     });
 
